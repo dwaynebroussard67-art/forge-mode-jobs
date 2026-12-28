@@ -5,7 +5,7 @@ any static host (Vercel, GitHub Pages, S3, nginx).
 
 | File | Role |
 | --- | --- |
-| `index.html` | Sales representative application form (posts to FormSubmit) |
+| `index.html` | Sales representative application form (posts to Web3Forms, with FormSubmit fallback) |
 | `thanks.html` | "You're approved" — shows the applicant their training key |
 | `partnering.html` | "Who you're partnering with" — carries **the final button** |
 | `fm-key.js` | Training-key plumbing + form delivery. **The only file you edit to change the link, the key, or the email backend.** |
